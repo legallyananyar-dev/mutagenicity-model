@@ -75,7 +75,9 @@ Code is released under the MIT Licence. Datasets retain their original licences.
 
 Citation information will be added when the manuscript is available.
 
-## Repository structure
+## Repository Structure
+
+```text
 amespk/
 ├── README.md
 ├── LICENSE
@@ -83,6 +85,7 @@ amespk/
 ├── pyproject.toml
 ├── environment.yml
 ├── .gitignore
+│
 ├── src/
 │   └── amespk/
 │       ├── __init__.py
@@ -96,6 +99,7 @@ amespk/
 │       ├── evaluate.py
 │       ├── stats.py
 │       └── cli.py
+│
 ├── scripts/
 │   ├── download_data.py
 │   ├── audit_ames.py
@@ -104,33 +108,44 @@ amespk/
 │   ├── make_oof.py
 │   ├── train_stage2.py
 │   └── make_figures.py
+│
 ├── notebooks/
 │   ├── 01_data_audit.ipynb
 │   ├── 02_stage1_baseline.ipynb
 │   ├── 03_stage2_comparison.ipynb
 │   └── 04_final_figures.ipynb
+│
 ├── configs/
 │   ├── ames.yaml
 │   ├── stage2.yaml
 │   └── paths.example.yaml
+│
 ├── data/
-│   ├── raw/.gitkeep
-│   ├── interim/.gitkeep
-│   ├── processed/.gitkeep
+│   ├── raw/
+│   │   └── .gitkeep
+│   ├── interim/
+│   │   └── .gitkeep
+│   ├── processed/
+│   │   └── .gitkeep
 │   └── README.md
+│
 ├── results/
 │   ├── tables/
 │   └── figures/
+│
 ├── tests/
 │   ├── test_standardize.py
 │   ├── test_splits.py
 │   ├── test_metrics.py
 │   └── test_no_leakage.py
+│
 ├── docs/
 │   ├── data_dictionary.md
 │   ├── methods.md
 │   ├── decisions.md
 │   └── data_sources.md
+│
 └── .github/
     └── workflows/
         └── tests.yml
+```
